@@ -1,0 +1,36 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Virtual Environment ===
+.venv/
+venv/
+env/
+
+# === Runtime Data (sensitive / generated) ===
+data/users.json
+data/*.db
+data/raw_eeg/
+logs/
+*.log
+
+# === IDE & Tools ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+
+# === OS ===
+Thumbs.db
+.DS_Store
+
+# === Misc ===
+NeuroPilot_Source_Code.txt
+*.pkl

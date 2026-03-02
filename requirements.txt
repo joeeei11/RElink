@@ -1,0 +1,22 @@
+# NeuroPilot - 脑机接口康复系统依赖清单
+
+# === 核心依赖 ===
+PyQt5>=5.15
+PyQt-Fluent-Widgets>=1.0.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+pandas>=1.5
+matplotlib>=3.7
+
+# === 推荐依赖 (增强体验) ===
+pyqtgraph>=0.13          # 高性能实时波形图 (替代 matplotlib 实时渲染)
+
+# === 可选硬件依赖 ===
+# pyserial>=3.5           # 串口通信
+# pybluez>=0.23           # 蓝牙通信 (仅 Windows/Linux)
+# pylsl>=1.16             # Lab Streaming Layer 支持
+
+# === 开发依赖 ===
+# pytest>=7.0
+# mypy>=1.0
